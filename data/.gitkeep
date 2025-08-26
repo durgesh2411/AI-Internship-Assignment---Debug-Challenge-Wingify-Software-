@@ -1,0 +1,5 @@
+# Data Directory
+
+This directory is used for temporarily storing uploaded blood test PDF files during processing.
+
+**Note**: PDF files are automatically deleted after processing for privacy and security.

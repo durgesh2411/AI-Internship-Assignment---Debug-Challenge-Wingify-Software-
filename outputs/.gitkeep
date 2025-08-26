@@ -1,0 +1,5 @@
+# Outputs Directory
+
+This directory is used for storing analysis outputs and reports.
+
+**Note**: This directory is maintained for future extensibility.
